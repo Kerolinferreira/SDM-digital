@@ -223,5 +223,5 @@ section { padding: clamp(4rem, 9vw, 7.5rem) 0; }
 /* Ajustes finos */
 .grade > *, .servico > *, .final .grade > * { min-width: 0; }
 .heroi h1 { max-width: 17ch; font-size: clamp(2.1rem, 1.4rem + 3.2vw, 3.6rem); }
-@media (min-width: 62rem) { .marca .assinatura { white-space: nowrap; max-width: none; } }
+
 .contatos, .rodape { overflow-wrap: anywhere; }
